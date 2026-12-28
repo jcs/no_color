@@ -216,6 +216,7 @@ color by default via `NO_COLOR`.
 | [elfinfo](https://github.com/xyproto/elfinfo) | Utility for displaying ELF information | [2020-01-17 / 1.0.1](https://github.com/xyproto/elfinfo/tree/1.0.1) |
 | [Elixir](https://elixir-lang.org) | Dynamic, functional language | [2020-01-27 / 1.10.0](https://github.com/elixir-lang/elixir/releases/tag/v1.10.0) |
 | [Elle](https://github.com/acquitelol/elle) | Statically typed compiled language | [2025-02-12](https://github.com/acquitelol/elle/commit/8872c8a582e015d2b1c50b18f460f0da63087354) |
+| [Elma](https://github.com/roblillack/elma) | Terminal email client | [2026-08-18 / 0.2.1](https://github.com/roblillack/elma/releases/tag/v0.2.1) |
 | [Elvish](https://elv.sh) | Powerful scripting language and versatile interactive shell | [2024-02-11 / 0.20.0](https://elv.sh/blog/0.20.0-release-notes.html) |
 | [enum4linux-ng](https://github.com/cddmp/enum4linux-ng) | Next generation enum4linux (Windows/Samba enumeration tool) | [2020-10-24 / 1.1.0](https://github.com/cddmp/enum4linux-ng/commit/fa8f371de9975d4613c6ed9582b26db2584d10d8) |
 | [esbuild](https://github.com/evanw/esbuild) | JS/TS/CSS bundler | [2021-05-18 / 0.12.0](https://github.com/evanw/esbuild/releases/v0.12.0) |
